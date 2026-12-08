@@ -25,15 +25,29 @@ FitTrack, yürüyüş, koşu ve bisiklet aktivitelerini kaydetmek için gelişti
 
 ## Ekran görüntüleri
 
-| Aktivite | Rozetler |
+### Tüm ekranlar
+
+<img src="docs/screenshots/tum-ekranlar-gizli.png" alt="FitTrack uygulamasının tüm ekranlarının kolajı; hesap bilgileri gizlenmiştir" width="620">
+
+### Uygulama ekranları
+
+| Aktivite ve rozet bildirimi | Aktivite |
 |---|---|
-| <img src="docs/screenshots/aktivite.jpg" alt="FitTrack aktivite ekranı" width="220"> | <img src="docs/screenshots/rozetler.jpg" alt="FitTrack rozet ekranı" width="220"> |
+| <img src="docs/screenshots/aktivite-badge-bildirimi.jpg" alt="Aktivite sırasında kazanılan rozet bildirimi" width="220"> | <img src="docs/screenshots/aktivite.jpg" alt="FitTrack aktivite ekranı" width="220"> |
+
+| Aktivite geçmişi | Rozetler |
+|---|---|
+| <img src="docs/screenshots/gecmis.jpg" alt="FitTrack aktivite geçmişi ekranı" width="220"> | <img src="docs/screenshots/rozetler.jpg" alt="FitTrack rozet ekranı" width="220"> |
+
+| Profil ve hedefler | Ana sayfa |
+|---|---|
+| <img src="docs/screenshots/profil-gizli.jpg" alt="FitTrack profil ve hedefler ekranı; kişisel bilgiler gizlenmiştir" width="220"> | <img src="docs/screenshots/ana-sayfa-gizli.jpg" alt="FitTrack ana sayfası; kullanıcı adı gizlenmiştir" width="220"> |
 
 ### Firestore Data
 
 <img src="docs/screenshots/firestore-data.png" alt="Firestore users belgesi ve activities alt koleksiyonu" width="720">
 
-Ekran görüntüsünde kullanıcıya ait UID, e-posta ve ad gizlenmiştir.
+Ekran görüntüsünde kullanıcıya ait UID, e-posta ve ad gizlenmiştir. Uygulama ekranlarındaki ad ve e-posta bilgileri de gizlilik için kapatılmıştır.
 
 ## Kurulum ve çalıştırma
 
