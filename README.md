@@ -25,6 +25,7 @@ The web app is exported as a single-page site and deployed from the `main` branc
 5. Restart Expo after editing environment variables.
 
 Without Firebase settings, the app clearly indicates **local demo mode**. Demo profile and activity data are stored on the device and are not synced to Firebase. Demo sign-in accepts an email and a password of at least six characters; password reset and cloud sync require Firebase configuration.
+For GitHub Pages, add the same six `EXPO_PUBLIC_FIREBASE_*` values as repository Actions secrets. Then run the **Deploy Expo web app to GitHub Pages** workflow manually to rebuild the hosted app with Firebase enabled.
 
 ## Firestore data layout
 
