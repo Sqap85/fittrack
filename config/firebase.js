@@ -1,5 +1,6 @@
 import { getApp, getApps, initializeApp } from 'firebase/app';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { Platform } from 'react-native';
 import {
   getAuth,
   getReactNativePersistence,
@@ -22,13 +23,17 @@ let db = null;
 
 if (firebaseConfigured) {
   const app = getApps().length ? getApp() : initializeApp(firebaseConfig);
-  try {
-    auth = initializeAuth(app, {
-      persistence: getReactNativePersistence(AsyncStorage),
-    });
-  } catch (error) {
-    if (error.code !== 'auth/already-initialized') throw error;
+  if (Platform.OS === 'web') {
     auth = getAuth(app);
+  } else {
+    try {
+      auth = initializeAuth(app, {
+        persistence: getReactNativePersistence(AsyncStorage),
+      });
+    } catch (error) {
+      if (error.code !== 'auth/already-initialized') throw error;
+      auth = getAuth(app);
+    }
   }
   db = getFirestore(app);
 }
